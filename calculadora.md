@@ -34,6 +34,5 @@ funcion suma
 
 ---
 
-Vista para preview
-
+Texto para pull
 
