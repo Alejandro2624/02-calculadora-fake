@@ -6,33 +6,29 @@ funcion suma
 
 ---
 
-funcion suma
+funcion resta
 
 ---
 
 ---
 
-funcion suma
+funcion multiplicacion
 
 ---
 
 ---
 
-funcion suma
+funcion division
 
 ---
 
 ---
 
-funcion suma
+funcion raiz cuadrada
 
 ---
 
 ---
 
-funcion suma
-
----
-
-Texto para pull
+Texto para github
 
